@@ -5,19 +5,15 @@ import SectionHeading from './section-heading'
 import { VerticalTimeline, VerticalTimelineElement } from 'react-vertical-timeline-component';
 import 'react-vertical-timeline-component/style.min.css';
 import { experiencesData } from '@/lib/data';
-import { useSectionInView } from '@/lib/hooks';
+
+const revealOptions = {
+    rootMargin: '0px 0px -15% 0px',
+    triggerOnce: true,
+};
 
 export default function Experience() {
-    const { ref, inView } = useSectionInView("Experience", 0.3);
-    const [isVisible, setIsVisible] = React.useState(false);
-    React.useEffect(() => {
-        if (inView) {
-            setIsVisible(true);
-        }
-    }, [inView]);
-
     return (
-        <section id='experience' ref={ref} className='scroll-mt-28 mb-28 sm:mb-40'>
+        <section id='experience' className='scroll-mt-28 mb-28 sm:mb-40'>
             <SectionHeading>
                 My Experience
             </SectionHeading>
@@ -26,7 +22,7 @@ export default function Experience() {
                     experiencesData.map((item, index) => (
                         <React.Fragment key={index}>
                             <VerticalTimelineElement
-                                visible={isVisible}
+                                intersectionObserverProps={revealOptions}
                                 contentStyle={{
                                     background: '#f3f4f6',
                                     boxShadow: 'none',

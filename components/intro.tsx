@@ -5,15 +5,12 @@ import React from 'react'
 import * as motion from 'framer-motion/client'
 import { BsArrowRight, BsGithub, BsLinkedin } from 'react-icons/bs'
 import { HiDownload } from 'react-icons/hi'
-import { useSectionInView } from '@/lib/hooks';
 import AtCoder from '@/public/AtCoder.svg'
 import { toast } from "sonner"
 
 export default function Intro() {
-    const { ref, inView } = useSectionInView("Home");
-
     return (
-        <section ref={ref} className='mb-28 max-w-[50rem] text-center sm:mb-0 scroll-mt-[100rem]' id="home">
+        <section className='mb-28 max-w-[50rem] text-center sm:mb-0 scroll-mt-[100rem]' id="home">
             <div className="flex items-center justify-center">
                 <div className="relative">
                     <motion.div
