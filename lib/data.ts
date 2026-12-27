@@ -99,7 +99,6 @@ export const projectsData = [
 ] as const;
 
 export const skillsData = [
-  // Frontend
   "HTML",
   "CSS",
   "TypeScript",
@@ -109,22 +108,18 @@ export const skillsData = [
   "Linaria",
   "Jotai",
   "Antd",
-  // Backend
   "Python",
   "FastAPI",
   "SQLAlchemy",
   "Crawler",
   "Numpy",
   "unittest",
-  // Database & Search
   "PostgreSQL",
   "OpenSearch",
-  // DevOps & Cloud
   "Git Actions",
   "Docker",
   "AWS",
   "GCP",
   "Azure",
-  // AI
   "LangChain",
 ] as const;
