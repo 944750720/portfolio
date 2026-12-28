@@ -25,8 +25,8 @@ export default function Project({ title, description, tags, imageUrl, href }: Pr
             className='group mb-3 sm:mb-8 last:mb-0'
         >
             <section
-                className='group bg-gray-100 max-w-[42rem] border border-black/5 rounded-lg overflow-hidden sm:pr-8 relative sm:h-[34rem] group-even:pl-8 hover:bg-gray-200 transition mb-3 sm:mb-8 last:mb-0'>
-                <div className='pt-4 pb-7 px-5 sm:pl-10 sm:pr-2 sm:pt-10 sm:group-odd:mr-0 sm:group-odd:ml-0 sm:max-w-[50%] flex flex-col h-full group-even:ml-[21rem] sm:group-even:ml-[21rem] group-even:mr-[0rem] group-odd:mr-[18rem] group-odd:ml-[7rem]'>
+                className='group bg-gray-100 max-w-[42rem] border border-black/5 rounded-lg overflow-hidden sm:pr-8 relative sm:h-[34rem] sm:group-even:pl-8 hover:bg-gray-200 transition mb-3 sm:mb-8 last:mb-0'>
+                <div className='pt-4 pb-7 px-5 sm:pl-10 sm:pr-2 sm:pt-10 sm:max-w-[50%] flex flex-col sm:h-full sm:group-even:ml-[21rem]'>
                     <h3 className='text-2xl font-semibold'>{title}</h3>
                     <p className='mt-2 leading-relaxed text-gray-700'>{description}</p>
                     <ul className='flex flex-wrap mt-4 gap-2 sm:mt-auto'>
@@ -36,19 +36,19 @@ export default function Project({ title, description, tags, imageUrl, href }: Pr
                     </ul>
                 </div>
 
-                <a href={href} target="_blank" className="block !cursor-pointer">
-                    <Image src={imageUrl} alt="Project I worked on" quality={95} className='absolute top-8 -right-44 w-[28.25rem] rounded-t-lg shadow-2xl
-        group-hover:scale-[1.04]
-        group-hover:-translate-x-3
-        group-hover:translate-y-3
-        group-hover:-rotate-2
+                <a href={href} target="_blank" className="block px-5 sm:px-0 !cursor-pointer">
+                    <Image src={imageUrl} alt="Project I worked on" quality={95} className='w-full rounded-t-lg shadow-2xl bg-white/25 transition
+        sm:absolute sm:top-8 sm:-right-44 sm:w-[28.25rem]
+        sm:group-even:right-[initial] sm:group-even:-left-32
 
-        group-even:group-hover:translate-x-3
-        group-even:group-hover:translate-y-3
-        group-even:group-hover:rotate-2
-        group-even: bg-white/25
-        group-even:right-[initial] transition
-        group-even:-left-32'
+        sm:group-hover:scale-[1.04]
+        sm:group-hover:-translate-x-3
+        sm:group-hover:translate-y-3
+        sm:group-hover:-rotate-2
+
+        sm:group-even:group-hover:translate-x-3
+        sm:group-even:group-hover:translate-y-3
+        sm:group-even:group-hover:rotate-2'
                     />
                 </a>
             </section>
