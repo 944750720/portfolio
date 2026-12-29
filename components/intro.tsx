@@ -59,7 +59,7 @@ export default function Intro() {
                 I&apos;m a {" "}
                 <span className="font-bold">Software Engineer </span>
                 with{" "}
-                <span className="font-bold">2.5 years of Python backend experience in AI Agent development (RAG, LLM OCR, LLM Pipeline, FastAPI), </span>
+                <span className="font-bold">3 years of Python backend experience in AI Agent development (RAG, LLM OCR, LLM Pipeline, FastAPI), </span>
                 1 year in{" "}
                 <span className="font-bold">React.js</span>
                 {" "}frontend, and{" "}

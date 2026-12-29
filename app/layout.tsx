@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-sans' })
 
 export const metadata = {
   title: 'Chen Hongji\'s Portfolio',
-  description: 'Chen Hongji\'s a software engineer with 2 years of experience',
+  description: 'Chen Hongji is a software engineer with 3 years of experience',
 }
 
 export default function RootLayout({
