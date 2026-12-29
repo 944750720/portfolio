@@ -81,7 +81,7 @@ export const experiencesData = [
     title: "AI Agent Engineer",
     location: "Shenzhen, China",
     description:
-      "I joined Longbridge Securities (长桥证券) as an AI Agent Engineer, building agentic AI for fintech with Python, Go, TypeScript and React.js.",
+      "I joined Longbridge Securities (长桥证券) as an AI Agent Engineer, building agentic AI for fintech across the full stack with Python, Go and TypeScript.",
     icon: React.createElement(FaLaptopCode),
     date: "2026.11 - present",
   },
