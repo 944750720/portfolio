@@ -24,13 +24,14 @@ export default function About() {
                 <span className="font-bold">The University of Tokyo</span>.{" "}
                 <span className="italic">My research focuses on radar signal processing and unsupervised machine learning</span>.
                 This journey has deepened my appreciation of Japanese culture and broadened my international perspective.{" "}
+                I now work as an <span className="font-bold">AI Agent Engineer</span> in Shenzhen.{" "}
                 My core tech stack includes{" "}
                 <span className="font-bold">
-                    Python (RAG, LLM pipeline, FastAPI) and TypeScript (React.js, Next.js).
+                    Python (RAG, LLM pipeline, FastAPI), TypeScript (React.js, Next.js) and Go.
                 </span>{" "}
                 I am always eager to learn new technologies, such as{" "}
                 <span className="font-bold">
-                    Node.js, and Golang.
+                    Node.js.
                 </span>{" "}
                 My goal is to become an excellent{" "}
                 <span className="font-bold">Full-Stack Engineer</span>.

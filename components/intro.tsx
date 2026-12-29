@@ -4,7 +4,6 @@ import Image from 'next/image'
 import React from 'react'
 import * as motion from 'framer-motion/client'
 import { BsArrowRight, BsGithub, BsLinkedin } from 'react-icons/bs'
-import { HiDownload } from 'react-icons/hi'
 import AtCoder from '@/public/AtCoder.svg'
 import { toast } from "sonner"
 
@@ -89,11 +88,6 @@ export default function Intro() {
                 >
                     Contact me here <BsArrowRight className='opacity-70 group-hover:translate-x-2 transition' />
                 </button>
-
-                <a href='/CV.pdf' download className='group bg-white text-gray-700 p-4 flex items-center gap-2 rounded-full outline-none hover:scale-105 active:scale-105 transition cursor-pointer border border-black/10'>
-                    Download CV
-                    <HiDownload className='opacity-60 group-hover:translate-y-1 transition' />
-                </a>
 
                 <a href="https://www.linkedin.com/in/hongji-chen" target='_blank' className='group bg-white text-gray-700 px-7 py-3 flex items-center gap-2 rounded-full outline-none hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer border border-black/10'>
                     <BsLinkedin />
