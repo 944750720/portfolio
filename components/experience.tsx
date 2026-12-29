@@ -7,7 +7,7 @@ import 'react-vertical-timeline-component/style.min.css';
 import { experiencesData } from '@/lib/data';
 
 const revealOptions = {
-    rootMargin: '0px 0px -15% 0px',
+    rootMargin: '0px 0px -120px 0px',
     triggerOnce: true,
 };
 
